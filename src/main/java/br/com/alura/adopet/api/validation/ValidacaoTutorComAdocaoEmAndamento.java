@@ -18,7 +18,7 @@ import java.util.List;
 
 
 @Component
-public class ValidacaoTutorComAdocaoEmAndamento {
+public class ValidacaoTutorComAdocaoEmAndamento implements ValidacaoSolicitacaoAdocao{
     @Autowired
     private AdocaoRepository adocaoRepository;
 
