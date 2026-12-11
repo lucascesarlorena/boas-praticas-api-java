@@ -1,7 +1,7 @@
 package br.com.alura.adopet.api.service;
 
 
-import br.com.alura.adopet.api.dto.AdocaoDto;
+import br.com.alura.adopet.api.dto.SolicitacaoAdocaoDto;
 import br.com.alura.adopet.api.dto.AprovacaoAdocaoDto;
 import br.com.alura.adopet.api.dto.ReprovacaoAdocaoDto;
 import br.com.alura.adopet.api.exception.ValidacaoException;
@@ -37,7 +37,7 @@ public class AdocaoService {
 
 
 
-    public void solicitar(AdocaoDto dto) {
+    public void solicitar(SolicitacaoAdocaoDto dto) {
 
         Pet pet = petRepository.getReferenceById(dto.idPet());
         Tutor tutor = tutorRepository.getReferenceById(dto.idTutor());
